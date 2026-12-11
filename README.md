@@ -1,0 +1,1 @@
+Direct summary: This repository contains a Python implementation for generating a mathematical visualization of a heart, using libraries such as NumPy and Matplotlib. You can include a brief "Technologies used" section, mentioning these tools and explaining how to run the script.
